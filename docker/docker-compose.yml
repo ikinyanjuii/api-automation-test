@@ -1,0 +1,6 @@
+version: '3.9'
+services:
+  api:
+    image: infralightio/test-integration-api
+    ports:
+      - "8080:8080"
